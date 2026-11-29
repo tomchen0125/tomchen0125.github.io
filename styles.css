@@ -47,11 +47,16 @@ p { line-height: 1.6; }
 .work, .about, .resume, .creative { padding-block: clamp(3.5rem, 9vw, 8rem); }
 .work { background: #e4e8dc; }
 .section-intro { color: var(--muted); margin-bottom: 2rem; }
-.cases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 3rem); }
+.cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 3rem); }
 .case { border-top: 1px solid var(--line); padding-top: 1.3rem; }
 .case p:last-child { margin-bottom: 0; }
-.project-links { padding-left: 1.15rem; line-height: 1.55; }
-.project-links li + li { margin-top: .6rem; }
+.agency-work { grid-column: 1 / -1; }
+.project-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem; padding: 0; margin: 1.5rem 0 0; list-style: none; }
+.video-card { display: block; min-width: 0; }
+.video-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--line); transition: transform .18s ease; }
+.video-card:hover img { transform: translateY(-2px); }
+.video-card span { display: block; margin-top: .5rem; }
+.music-work .video-card { max-width: 24rem; }
 .about { min-height: 65svh; display: grid; align-items: center; }
 .about h2 { font: 700 .8rem/1.5 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1.6rem; }
 .about .mo-wh__text { margin-bottom: 0; }
