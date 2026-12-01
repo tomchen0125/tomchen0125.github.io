@@ -16,8 +16,8 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead wrap">
-    <a class="brand" href="#main">Tse Hsiang(Tom) Chen</a>
+  <header class="masthead wrap" id="top" tabindex="-1">
+    <a class="brand" href="#top">Tse Hsiang(Tom) Chen</a>
     <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#resume">Résumé</a><a href="#creative">Creative</a></nav>
   </header>
   <main id="main">
@@ -32,9 +32,9 @@
         <img class="portrait" src="assets/portrait.webp?v=2" alt="Portrait of Tse Hsiang(Tom) Chen" width="842" height="1200" fetchpriority="high">
       </div>
     </section>
-    <section class="featured" id="featured" aria-labelledby="featured-title">
+    <section class="featured" id="work" tabindex="-1" aria-labelledby="featured-title">
       <div class="wrap">
-        <a class="featured-card" href="panadol-cold-flu.html">
+        <a id="featured" class="featured-card" href="panadol-cold-flu.html">
           <img src="https://i.ytimg.com/vi/yqHkFs0WViU/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
           <div>
             <p class="label">Featured campaign · Leo Burnett · 2025</p>
@@ -45,7 +45,7 @@
         </a>
       </div>
     </section>
-    <section class="work" id="work">
+    <section class="work">
       <div class="wrap">
         <h2>Selected work</h2>
         <p class="section-intro">Campaign delivery, workflow automation, and creative pitches.</p>
@@ -127,6 +127,6 @@
       </div>
     </section>
   </main>
-  <footer class="wrap"><span>Tse Hsiang(Tom) Chen · Taipei, Taiwan</span><a href="#main">Back to top ↑</a></footer>
+  <footer class="wrap"><span>Tse Hsiang(Tom) Chen · Taipei, Taiwan</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
