@@ -84,6 +84,9 @@ p { line-height: 1.6; }
 .resume-grid { margin-top: 2.7rem; }
 .resume-grid h3 { border-top: 1px solid var(--line); padding-top: 1.25rem; margin-top: 2.2rem; }
 .resume-grid h3:first-child { margin-top: 0; }
+.resume-detail h2 { margin: 2.2rem 0 1rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: clamp(1.65rem, 3vw, 2.35rem); letter-spacing: -.035em; }
+.resume-detail h2:first-child { margin-top: 0; }
+.resume-detail article h3 { margin: 1rem 0 .23rem; padding: 0; border: 0; font: 700 1rem/1.35 system-ui, sans-serif; letter-spacing: normal; }
 .date { color: var(--muted); font-size: .86rem; margin-bottom: .35rem; }
 .gallery img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; background: #29372e; }
 .sketch { margin-top: .8rem; }
