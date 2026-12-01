@@ -47,7 +47,7 @@ p { line-height: 1.6; }
 .button { display: inline-flex; gap: 1.25rem; align-items: center; min-height: 46px; padding: .65rem 1rem; background: #2f4b38; color: #fff; text-decoration: none; transition: transform .18s, background .18s; }
 .button:hover { transform: translateY(-2px); background: #203a29; color: #fff; }
 .button:active { transform: translateY(1px); }
-.work, .about, .resume, .creative { padding-block: clamp(3.5rem, 9vw, 8rem); }
+.work, .resume, .creative { padding-block: clamp(3.5rem, 9vw, 8rem); }
 .work { background: #e4e8dc; }
 .section-intro { color: var(--muted); margin-bottom: 2rem; }
 .cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 3rem); }
@@ -74,9 +74,10 @@ p { line-height: 1.6; }
 .video-card:hover img { transform: translateY(-2px); }
 .video-card span { display: block; margin-top: .5rem; }
 .music-work .video-card { max-width: 24rem; }
-.about { min-height: 65svh; display: grid; align-items: center; }
-.about h2 { font: 700 .8rem/1.5 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1.6rem; }
-.about .mo-wh__text { margin-bottom: 0; }
+.about { padding-block: clamp(2.5rem, 6vw, 5.5rem); }
+.about h2 { color: var(--accent); font-size: clamp(2rem, 4vw, 3.5rem); }
+.about p { max-width: 48ch; margin-bottom: 0; font: 400 clamp(1.125rem, 2.1vw, 1.65rem)/1.5 var(--font-display); }
+.about a { color: var(--accent); }
 .resume { background: #e8e4d9; }
 .resume-grid, .gallery, .music-work { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.6rem, 5vw, 5rem); }
 .music-work { margin-bottom: clamp(2.5rem, 5vw, 5rem); }
@@ -100,7 +101,6 @@ footer { border-top: 1px solid var(--line); padding-block: 1.5rem; display: flex
   .cases, .resume-grid, .gallery, .music-work, .hero-content { grid-template-columns: 1fr; }
   .portrait { justify-self: start; max-width: min(100%, 15rem); }
   .masthead { flex-wrap: wrap; padding-top: .4rem; }
-  .about { min-height: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
