@@ -69,6 +69,10 @@ p { line-height: 1.6; }
 .campaign-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem; }
 .agency-work { grid-column: 1 / -1; }
 .project-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem; padding: 0; margin: 1.5rem 0 0; list-style: none; }
+.project-card { display: flex; height: 100%; flex-direction: column; gap: .65rem; padding: 1rem; border: 1px solid var(--line); text-decoration: none; }
+.project-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--bg); }
+.project-name { font-weight: 700; overflow-wrap: anywhere; }
+.project-action { margin-top: auto; color: var(--accent); font-size: .9rem; text-decoration: underline; }
 .video-card { display: block; min-width: 0; }
 .video-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--line); transition: transform .18s ease; }
 .video-card:hover img { transform: translateY(-2px); }
