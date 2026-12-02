@@ -19,7 +19,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Portrait of Tse Hsiang(Tom) Chen beside his name and role.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -125,7 +125,27 @@
         </div>
         <div class="gallery">
           <article><h3>Lighting a night scene</h3><p>I use Blender to explore how much of a scene can be told through light. In this forest render, the train is mostly in shadow, with lamps and a narrow strip of blue revealing its shape.</p><img src="assets/night-train.webp" alt="A 3D train with dim lights emerging from a forest at night" width="1057" height="739" loading="lazy"></article>
-          <article><h3>From sketch to character</h3><p>This piece began as a pencil sketch. I turned the character into a 3D model, retaining its oversized ears and simple silhouette, then placed it in a forest to explore how the colors and textures read in a scene.</p><img src="assets/forest-character.webp" alt="An orange 3D character standing at the base of a tree" width="795" height="829" loading="lazy"><details class="sketch"><summary>See the original sketch</summary><img src="assets/forest-character-sketch.webp" alt="Pencil sketch of the forest character" width="724" height="422" loading="lazy"></details></article>
+          <article>
+            <h3>From sketch to character</h3>
+            <p>I kept the oversized ears and simple silhouette from the pencil sketch when I modeled the character in Blender.</p>
+            <fieldset class="character-comparison">
+              <legend class="comparison-controls">Choose a character view</legend>
+              <input class="comparison-controls" type="radio" name="character-view" id="character-sketch" checked>
+              <label class="comparison-controls" for="character-sketch">Sketch</label>
+              <input class="comparison-controls" type="radio" name="character-view" id="character-render">
+              <label class="comparison-controls" for="character-render">Render</label>
+              <div class="character-views">
+                <figure class="character-sketch">
+                  <figcaption>Sketch</figcaption>
+                  <img src="assets/forest-character-sketch.webp" alt="Pencil sketch showing the character’s oversized pointed ears and simplified silhouette" width="724" height="422" loading="lazy">
+                </figure>
+                <figure class="character-render">
+                  <figcaption>Blender render</figcaption>
+                  <img src="assets/forest-character.webp" alt="Orange 3D character with oversized pointed ears standing at the base of a tree" width="795" height="829" loading="lazy">
+                </figure>
+              </div>
+            </fieldset>
+          </article>
         </div>
       </div>
     </section>
