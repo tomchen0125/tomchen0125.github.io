@@ -20,8 +20,9 @@
   <meta property="og:image:alt" content="Portrait of Tse Hsiang(Tom) Chen beside his name and role.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="stream.css"><script defer src="stream.js"></script>
 </head>
-<body>
+<body class="stream-home">
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead wrap" id="top" tabindex="-1">
     <a class="brand" href="#top">Tse Hsiang(Tom) Chen</a>
@@ -34,53 +35,65 @@
         <p class="label">Senior Account Executive · Taipei</p>
         <h1 id="intro">Tse Hsiang(Tom) <span>Chen</span></h1>
         <p class="lead">I manage integrated advertising campaigns at Leo Burnett and build tools to automate reporting.</p>
-        <div class="actions"><a class="button" href="panadol-cold-flu.html">Read the Panadol case study <span aria-hidden="true">→</span></a><a href="#resume">Read my résumé</a></div>
+        <div class="actions"><a class="button" href="#work">Explore the work <span aria-hidden="true">→</span></a><a href="#resume">Read my résumé</a></div>
         </div>
         <img class="portrait" src="assets/portrait.webp?v=2" alt="Portrait of Tse Hsiang(Tom) Chen" width="842" height="1200" fetchpriority="high">
       </div>
     </section>
-    <section class="featured" id="work" tabindex="-1" aria-labelledby="featured-title">
-      <div class="wrap">
-        <a id="featured" class="featured-card" href="panadol-cold-flu.html">
-          <img src="https://i.ytimg.com/vi/yqHkFs0WViU/maxresdefault.jpg" onerror="this.onerror=null;this.src='assets/share-panadol.jpg';" alt="" width="1280" height="720" loading="lazy">
-          <div>
-            <p class="label">Featured campaign · Leo Burnett · 2025</p>
-            <h2 id="featured-title">Panadol Cold &amp; Flu</h2>
-            <p>I supported digital execution for the 2025 campaign, which exceeded 50 million digital views.</p>
-            <span class="case-action">Read the case study →</span>
-          </div>
-        </a>
+    <section class="edition" id="featured" aria-labelledby="featured-title">
+      <div class="wrap edition-grid">
+        <img class="edition-image" src="https://i.ytimg.com/vi/yqHkFs0WViU/maxresdefault.jpg" onerror="this.onerror=null;this.src='assets/share-panadol.jpg';" alt="Panadol Cold &amp; Flu campaign cover" width="1280" height="720">
+        <div class="edition-copy">
+          <p class="label">Featured campaign · Leo Burnett · 2025</p>
+          <h2 id="featured-title">Panadol Cold &amp; Flu</h2>
+          <p>I supported digital execution on the account team. The campaign exceeded 50 million digital views.</p>
+          <div class="edition-actions"><a class="edition-button" href="panadol-cold-flu.html">Read case study <span aria-hidden="true">→</span></a><a class="edition-play" href="https://youtu.be/yqHkFs0WViU" data-play>Play 25-second ad</a></div>
+        </div>
       </div>
     </section>
-    <section class="work">
+    <section class="library" id="work" tabindex="-1" aria-labelledby="library-title">
       <div class="wrap">
-        <h2>Selected work</h2>
-        <p class="section-intro">Campaign delivery, workflow automation, and creative pitches.</p>
-        <div class="cases">
-          <article class="case">
-            <p class="label">Integrated marketing</p><h3>Six months, one home appliance campaign</h3>
-            <h4>My role</h4><p>I coordinated 20+ stakeholders across creative, strategy, production, media, finance, and external vendors. I managed the timeline and kept teams aligned during delivery.</p>
-            <h4>Team results</h4><p>The campaign recorded 37.2M impressions, reached more than 7.8M people, and generated 36K+ social interactions.</p>
-            <p><a class="case-link" href="home-appliance-campaign.html">Read the home appliance case study <span aria-hidden="true">→</span></a></p>
+        <div class="library-head">
+          <h2 id="library-title">Work library</h2>
+          <div class="library-filters" hidden>
+            <label>Work type<select id="work-type"><option value="">All work</option><option value="campaign">Integrated advertising</option><option value="automation">Reporting automation</option><option value="creative">Creative</option></select></label>
+            <label>Brand<select id="work-brand"><option value="">All brands</option><option value="panadol">Panadol</option><option value="appliance">Home appliance brand</option><option value="philips">Philips</option><option value="rmhc">Ronald McDonald House Taiwan</option></select></label>
+          </div>
+        </div>
+        <p class="library-status" aria-live="polite" hidden></p>
+        <div class="library-grid">
+          <article class="library-item" data-work="campaign" data-brand="panadol">
+            <div class="library-art art-campaign" aria-hidden="true"><img src="assets/share-panadol.jpg" alt="" loading="lazy"></div>
+            <div class="library-copy"><p class="label">Panadol · Integrated advertising</p><h3><a href="panadol-cold-flu.html">Cold &amp; Flu</a></h3><p>Supported digital execution on the account team.</p></div>
           </article>
-          <article class="case">
-            <p class="label">Workflow automation</p><h3>AI reporting prototypes</h3>
-            <h4>My role</h4><p>I led a five-person team to identify recurring reporting tasks and built a financial reporting agent.</p>
-            <h4>Team deliverables</h4><p>We prototyped two additional agents for media briefs and campaign performance reports, then evaluated potential time and cost savings.</p>
-            <p><a class="case-link" href="ai-reporting-prototypes.html">See the AI reporting example <span aria-hidden="true">→</span></a></p>
+          <article class="library-item" data-work="campaign" data-brand="appliance">
+            <div class="library-art art-campaign" aria-hidden="true">Six<br>months</div>
+            <div class="library-copy"><p class="label">Home appliance brand · Integrated advertising</p><h3><a href="home-appliance-campaign.html">Six months, one campaign</a></h3><p>Managed the timeline and coordinated 20+ stakeholders.</p></div>
           </article>
-          <article class="case agency-work">
-            <p class="label">Agency work</p><h3>Campaigns at Leo Burnett</h3>
-            <h4>My role</h4><p>I worked on these projects in my role on the account team. The links show the campaigns' publicly released work.</p>
-            <ul class="project-links">
-              <li><a class="project-card" href="https://youtu.be/Jtui5CSY790"><img src="https://i.ytimg.com/vi/Jtui5CSY790/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="project-name">Panadol Muscle Relief · Everyday pain</span><span class="project-action">Watch on YouTube <span aria-hidden="true">↗</span></span></a></li>
-              <li><a class="project-card" href="https://youtu.be/y4-Gy6BsXTs"><img src="https://i.ytimg.com/vi/y4-Gy6BsXTs/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="project-name">Philips · AC4221 air purifier</span><span class="project-action">Watch on YouTube <span aria-hidden="true">↗</span></span></a></li>
-              <li><a class="project-card" href="https://youtu.be/A5M8P7LGCLQ"><img src="https://i.ytimg.com/vi/A5M8P7LGCLQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="project-name">Panadol · Headaches at work</span><span class="project-action">Watch on YouTube <span aria-hidden="true">↗</span></span></a></li>
-              <li><a class="project-card" href="https://www.ronaldmcdonaldhouse.org.tw/Taipei-House-Mybear-Dm/"><span class="project-name">Ronald McDonald House Taiwan · Taipei House MyBear</span><span class="project-action">Visit the official website <span aria-hidden="true">↗</span></span></a></li>
-              <li><a class="project-card" href="https://youtu.be/zCGIgOxkUPQ"><img src="https://i.ytimg.com/vi/zCGIgOxkUPQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="project-name">Ronald McDonald House Taiwan · Families' stories</span><span class="project-action">Watch on YouTube <span aria-hidden="true">↗</span></span></a></li>
-            </ul>
+          <article class="library-item" data-work="automation" data-brand="">
+            <div class="library-art art-automation" aria-hidden="true">Budget<br>Spend<br>Balance</div>
+            <div class="library-copy"><p class="label">Workflow automation</p><h3><a href="ai-reporting-prototypes.html">AI reporting prototypes</a></h3><p>Led a five-person team and built a financial reporting agent.</p></div>
+          </article>
+          <article class="library-item" data-work="campaign" data-brand="panadol">
+            <div class="library-art art-campaign" aria-hidden="true">Everyday<br>pain</div>
+            <div class="library-copy"><p class="label">Panadol · Official video</p><h3><a href="https://youtu.be/Jtui5CSY790">Panadol Muscle Relief ↗</a></h3><p>Account team contributor.</p></div>
+          </article>
+          <article class="library-item" data-work="campaign" data-brand="philips">
+            <div class="library-art art-campaign" aria-hidden="true">AC4221</div>
+            <div class="library-copy"><p class="label">Philips · Official video</p><h3><a href="https://youtu.be/y4-Gy6BsXTs">AC4221 air purifier ↗</a></h3><p>Account team contributor.</p></div>
+          </article>
+          <article class="library-item" data-work="campaign" data-brand="rmhc">
+            <div class="library-art art-campaign" aria-hidden="true">MyBear</div>
+            <div class="library-copy"><p class="label">Ronald McDonald House Taiwan · Official site</p><h3><a href="https://www.ronaldmcdonaldhouse.org.tw/Taipei-House-Mybear-Dm/">Taipei House MyBear ↗</a></h3><p>Account team contributor.</p></div>
+          </article>
+          <article class="library-item" data-work="creative" data-brand="">
+            <div class="library-art art-creative" aria-hidden="true"><img src="assets/forest-character.webp" alt="" loading="lazy"></div>
+            <div class="library-copy"><p class="label">Blender · Personal work</p><h3><a href="#character-work">From sketch to character</a></h3><p>Compare the pencil sketch with my Blender render.</p></div>
           </article>
         </div>
+        <details class="catalog-more"><summary>More public campaigns</summary>
+          <ul><li><a href="https://youtu.be/A5M8P7LGCLQ">Panadol · Headaches at work</a></li><li><a href="https://youtu.be/zCGIgOxkUPQ">Ronald McDonald House Taiwan · Families’ stories</a></li></ul>
+        </details>
       </div>
     </section>
     <section class="about" id="about" aria-labelledby="about-title">
@@ -125,7 +138,7 @@
         </div>
         <div class="gallery">
           <article><h3>Lighting a night scene</h3><p>I use Blender to explore how much of a scene can be told through light. In this forest render, the train is mostly in shadow, with lamps and a narrow strip of blue revealing its shape.</p><img src="assets/night-train.webp" alt="A 3D train with dim lights emerging from a forest at night" width="1057" height="739" loading="lazy"></article>
-          <article>
+          <article id="character-work">
             <h3>From sketch to character</h3>
             <p>I kept the oversized ears and simple silhouette from the pencil sketch when I modeled the character in Blender.</p>
             <fieldset class="character-comparison">
@@ -151,5 +164,11 @@
     </section>
   </main>
   <footer class="wrap"><span>Tse Hsiang(Tom) Chen · Taipei, Taiwan</span><a href="#top">Back to top ↑</a></footer>
+  <dialog class="media-dialog" aria-labelledby="media-title">
+    <div class="media-bar"><h2 id="media-title">Panadol Cold &amp; Flu</h2><form method="dialog"><button type="submit">Close</button></form></div>
+    <div class="media-frame"></div>
+    <a href="https://youtu.be/yqHkFs0WViU">Watch on YouTube ↗</a>
+  </dialog>
+
 </body>
 </html>
